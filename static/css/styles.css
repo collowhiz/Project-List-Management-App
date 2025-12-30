@@ -1,0 +1,209 @@
+#title{
+    background-color: #e1d0cc;
+    color: #fff;
+  }
+  
+#title-projects{
+  background-color: #635e5d;
+  color: #fff;
+  margin: 20px;
+}
+
+
+.image-container {
+    position: relative;
+    width: 500px; /* Adjust width as needed */
+    height: auto;
+}
+.text-container{
+  position: relative;
+  z-index: 1000;
+  margin-top: 100px;
+  color: #8f8f8f;
+
+}
+
+/* Title Image */
+.title-image{
+  width: 100%;
+  transform: rotate(0);
+  height: auto;
+  display: block;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.text-overlay {
+    position: absolute;
+    top: 35%;  /* Center vertically */
+    left: 50%; /* Center horizontally */
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-align: center;
+    width: fit-content;
+}
+
+
+
+
+
+  body{
+    font-family: "Montserrat";
+  }
+  
+  .container-fluid{
+    padding: 3% 15% 7%;
+  }
+  
+  h1{
+    font-family: 'Montserrat-Black';
+    font-size: 3.5rem;
+    font-weight: bold;
+    line-height: 1.5;
+  }
+  h2{
+    font-family: "Montserrat-bold";
+    font-size: 3rem;
+    line-height: 1.5;
+  }
+  h3{
+    font-family: "Montserrat-bold";
+    font-size: 1.5rem;
+  }
+  p{
+    color: #8f8f8f;
+  }
+  
+  /* Navigation Bar */
+  .navbar{
+    padding:0 0 4.5rem;
+    position: absolute;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+  }
+  .navbar-brand{
+    font-family: "Ubuntu";
+    font-size: 2.5rem;
+    font-weight: bold;
+  }
+  .nav-item{
+    padding: 0 18px;
+  }
+  .nav-link{
+    font-size: 1.2rem;
+    font-family: "Montserrat-Light";
+    right: 0;
+    color: #8f8f8f;
+  }
+  .download-button{
+    margin: 5% 3% 5% 0;
+  }
+  .task-button{
+    margin: 5% 3% 5% 2%;
+    padding: 40px;
+  }
+  
+ 
+  
+  /* Features Section */
+  #features{
+    padding:7% 15%;
+    background-color: #fff;
+    position: relative;
+  }
+  .feature-box{
+    text-align: center;
+    padding: 4.5%;
+  }
+  .icon{
+    color: #ef8172;
+    margin-bottom: 1rem;
+  }
+  .icon:hover{
+    color: #ff4c68;
+  }
+  
+  /* Testimonial Section */
+  
+  #testimonials{
+    text-align: center;
+    background-color: #a5a19f;
+    color: #fff;
+  }
+  .testimonial-image{
+    width: 15%;
+    border-radius: 100%;
+    margin: 20px;
+  }
+  .carousel-item{
+    padding: 7% 15%;
+  }
+  
+  /* Press Section */
+  #press{
+    background-color: #e1d0cc;
+    text-align: center;
+    padding-bottom: 3%;
+  }
+  .press-logo{
+    width: 15%;
+    margin: 20px 20px 50px;
+  }
+  
+  /* Pricing Section */
+  
+  #pricing{
+    padding: 100px;
+    text-align: center;
+  }
+  .pricing-column {
+    padding: 3% 2%;
+  }
+  
+  #cta{
+    background-color: #a5a19f;
+    padding: 7% 15%;
+    color: #fff;
+    text-align: center;
+  }
+  
+  /* CTA section */
+  
+  .cta-heading{
+    font-family: "Montserrat-Black";
+    font-size: 4.0rem;
+    line-height: 1.5;
+  }
+  
+  /* Footer Section */
+  #footer{
+    padding: 7% 15%;
+    text-align: center;
+  }
+  .social-icon{
+    margin: 20px 10px;
+  }
+  
+  @media (max-width: 1028px) {
+    #title{
+      text-align: center;
+    }
+    .title-image{
+      position: absolute;
+      transform: rotate(0);
+      width: 100%;
+      top: 0;
+      right: 0;
+    }
+    .download-button{
+      margin-top: 50px;
+    }
+  
+  }
+  
